@@ -6,4 +6,5 @@ void main(List<String> args) {
 
   print('The sum is $sum.');
   print(c.toLowerCase());
+  print('this is. a test');
 }
